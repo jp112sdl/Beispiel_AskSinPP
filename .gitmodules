@@ -1,0 +1,3 @@
+[submodule "examples/RWE/HM-ES-PMSw1-Pl-DN-R1-EFM32"]
+	path = examples/RWE/HM-ES-PMSw1-Pl-DN-R1-EFM32
+	url = https://github.com/jp112sdl/HM-ES-PMSw1-Pl-DN-R1-EFM32
